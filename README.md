@@ -4,8 +4,6 @@
 
 Afterthought is a quiet, first-person 3D walk through nature that runs in the browser and installs like an app. Walk without an edge, sit, lie down, swim, write something if you want to, and watch it leave.
 
-![Flower Garden](public/assets/real/cards/flower-garden.webp)
-
 ## Places
 
 | Day | Night |
@@ -23,21 +21,6 @@ There is no account, no analytics and no server. What you write stays in memory 
 Reduced motion, reduced visual effects, brightness, text size, sound captions, volume and mute are built in. Rain blinking is off by default.
 
 Afterthought is for rest and expression. It is not therapy and does not replace professional care.
-
-## Run it
-
-Needs Node.js 22 or newer.
-
-```bash
-npm install
-npm run dev
-```
-
-Then open http://localhost:3000. `npm run build` writes the finished site to `dist/`, ready for any static host. On a live site, visitors are asked to install the app first; the opening ride and the places are inside it. On phones the view turns sideways by itself.
-
-## Hosting from this repository
-
-On Cloudflare Pages or Netlify, use the build command `npm run build` and the output folder `dist`.
 
 ## Built with
 
